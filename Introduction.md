@@ -1,0 +1,28 @@
+# Introduction to CmTetris
+
+The CmTetris project started in the hope to create a WPF game in which players may finally work out a complete [periodic table of elements](https://en.wikipedia.org/wiki/Periodic_table) out of the standard [tetrominos](https://en.wikipedia.org/wiki/Tetromino) (which is also known as *tetriminos*) following the classic [Tetris](https://en.wikipedia.org/wiki/Tetris) rules. In order to do so the whole project is divided into 3 individual parts, as shown below.
+
+### 1. `SimpleTetris`
+This is the first part of the project, and also the first part implemented. The aim of this project is to demonstrate a simple Tetris game with MVVM designing patterns as the foundation of the whole project.
+
+More details about this project can be found in the related wiki page.
+
+The final result of this project can be found [here](https://github.com/CSharperMantle/CmTetris/tree/main/SimpleTetris). Not recommended to play this part, as it serves only as a demonstration but not production.
+
+### 2. `Tetriminify`
+This is the second part of the project. The goal of this project is to create an algorithm to give plans on dividing arbitrary patterns into a closest tetrimino stacking pattern which will be used as the core algorithm in generating the game map.
+
+This algorithm mainly contains two components: the [`Tetriminify.Generator`](https://github.com/CSharperMantle/CmTetris/tree/main/Tetriminify/Generator) namespace and the [`Tetriminify.Sorter`](https://github.com/CSharperMantle/CmTetris/tree/main/Tetriminify/Sorter) namespace. The former focuses on generating tetrimino patterns for arbitrary user-provided template, and if it is not possible to partition the given template, it will also provide proper error messages.
+
+The latter focuses on sorting tetrimino falling orders so that a in-game solution to the given list of generated tetriminos is possible. For example, you will not be able to finish the game if the game requires you to place a tetrimino to a specific place but all blocks around it are all occupied. Guaranteed by the algorithm, the `Sorter` will emit a possible order of tetriminos in which players can successfully finish the game. It is also *polymorphic* because it will randomly choose an order from all possible orders, which is also promised by its algorithm. These made it very suitable to be used in a game.
+
+This project provides a GUI and users can interact with the tool to generate their own tetris patterns and falling orders.
+
+More details about this project can be found at the corresponding wiki page.
+
+### 3. `Periotris`
+This is the final project of the collection, *currently*, which implements a fully-functional production-quality Tetris game with the periodic table. The name 'periotris' is taken after 'periodic' and 'tetris', which are the core features of the game. This game contains a wide variety of features, including 'Quick fix' and 'Assistance grid'. This MVVM application has evolved for many versions and it is currently both tested in and widely accepted by my classmates and chemistry teachers in my school. The game is described as 'challenging and very helpful for remembering the periodic table' by most of the players. Currently I plan to add more features to it in the future.
+
+This project is completely playable.
+
+More details about this project can be found at the [README.md](https://github.com/CSharperMantle/CmTetris/blob/main/README.md) and the corresponding wiki page.
