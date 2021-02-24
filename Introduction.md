@@ -23,6 +23,9 @@ More details about this project can be found at the corresponding wiki page.
 ### 3. `Periotris`
 This is the final project of the collection, *currently*, which implements a fully-functional production-quality Tetris game with the periodic table. The name 'periotris' is taken after 'periodic' and 'tetris', which are the core features of the game. This game contains a wide variety of features, including 'Quick fix' and 'Assistance grid'. This MVVM application has evolved for many versions and it is currently both tested in and widely accepted by my classmates and chemistry teachers in my school. The game is described as 'challenging and very helpful for remembering the periodic table' by most of the players. Currently I plan to add more features to it in the future.
 
+![Chemistry teacher Mr. Xu tests the game](https://user-images.githubusercontent.com/32665105/108997985-40ae1d00-76db-11eb-9204-acd5eaa1eeef.jpg)
+*Figure: Our chemistry teacher Mr. Long-di Xu tests the game in Colorless Mode*
+
 This project is completely playable.
 
 More details about this project can be found at the [README.md](https://github.com/CSharperMantle/CmTetris/blob/main/README.md) and the corresponding wiki page.
