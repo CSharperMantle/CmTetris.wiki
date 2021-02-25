@@ -25,6 +25,6 @@
 5. Check the subfolders for each project in the solution folder for built files.
 
 ## Support
-Get stuck? Don't know how to makr it run? If you come across *any* problems please leave an [issue](https://github.com/CSharperMantle/CmTetris/issues). I am always happy to solve them for you.
+Get stuck? Don't know how to make it run? If you come across *any* problems please leave an [issue](https://github.com/CSharperMantle/CmTetris/issues). I am always happy to solve them for you.
 
 *Happy reacting with CmTetris!*
