@@ -1,5 +1,3 @@
-# Introduction to CmTetris
-
 The CmTetris project started in the hope to create a WPF game in which players can work out a complete [periodic table of elements](https://en.wikipedia.org/wiki/Periodic_table) out of the standard [tetrominos](https://en.wikipedia.org/wiki/Tetromino) (which is also known as *tetriminos*) following the classic [Tetris](https://en.wikipedia.org/wiki/Tetris) rules. In order to do so the whole project is divided into 3 individual parts, as shown below.
 
 ### 1. `SimpleTetris`
