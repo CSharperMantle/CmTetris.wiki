@@ -11,7 +11,7 @@
 
 *Currently WIP.*
 
-## 3. Build from source.
+## 3. Build from source
 ### Requirements
 * Visual Studio 2017 or above ([link to Microsoft](https://visualstudio.microsoft.com/vs/))
 * .NET Framework 4.6.1 (see above for link)
