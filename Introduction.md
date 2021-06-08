@@ -7,7 +7,20 @@ More details about this project can be found in the related wiki page.
 
 The final result of this project can be found [here](https://github.com/CSharperMantle/CmTetris/tree/main/SimpleTetris). Not recommended to play this part, as it serves only as a demonstration but not production.
 
+#### Controls
+* `A`: Move left
+* `D`: Move right
+* `S`: Move down
+* `Space`: Rotate
+* `Esc`: Pause
+
 ### 2. `Tetriminify`
+![GUI of Tetriminify 1.1.0.0](https://user-images.githubusercontent.com/32665105/108998874-7dc6df00-76dc-11eb-88d0-78ec5dee8abf.png)
+
+*Figure: GUI of Tetriminify 1.1.0.0 with a generated tiling pattern (lower right) and falling orders (lower left) on display. A: Empty block. U: Unavailable block. L, C, I: L-shaped tetrimino, cubic tetrimino, linear tetrimino*
+
+> A tool to generate tetromino tiling patterns and tetrimino falling orders for arbitrary given templates.
+
 This is the second part of the project. The goal of this project is to create an algorithm to give plans on dividing arbitrary patterns into a closest tetrimino stacking pattern (i.e. *tiling* a pattern) which will be used as the core algorithm in generating the game map.
 
 This algorithm mainly contains two components: the [`Tetriminify.Generator`](https://github.com/CSharperMantle/CmTetris/tree/main/Tetriminify/Generator) namespace and the [`Tetriminify.Sorter`](https://github.com/CSharperMantle/CmTetris/tree/main/Tetriminify/Sorter) namespace. The former focuses on tiling arbitrary user-provided templates, and if it is not possible to tile the given template, it will also provide proper error messages.
@@ -19,6 +32,13 @@ This project provides a GUI and users can interact with the tool to generate the
 More details about this project can be found at the corresponding wiki page.
 
 ### 3. `Periotris`
+
+![Screenshot of Periotris](https://user-images.githubusercontent.com/32665105/108997960-37bd4b80-76db-11eb-8554-237beb8d5d3e.png)
+
+*Figure: In-game screenshot of Periotris 1.5.2.1 with 'Colors' and 'Assistance grid' options enabled*
+
+> A Tetris game based on the theme of the Periodic Table of Elements.
+
 This is the final project of the collection, *currently*, which implements a fully-functional production-quality Tetris game with the periodic table. The name 'periotris' is taken after 'periodic' and 'tetris', which are the core features of the game. This game contains a wide variety of features, including 'Quick fix' and 'Assistance grid'. This MVVM application has evolved for many versions and it is currently both tested in and widely accepted by my classmates and chemistry teachers in my school. The game is described as 'challenging and very helpful for remembering the periodic table' by most of the players. Currently I plan to add more features to it in the future.
 
 ![Chemistry teacher Mr. Xu tests the game](https://user-images.githubusercontent.com/32665105/108997985-40ae1d00-76db-11eb-9204-acd5eaa1eeef.jpg)
@@ -26,4 +46,12 @@ This is the final project of the collection, *currently*, which implements a ful
 
 This project is completely playable.
 
-More details about this project can be found at the [README.md](https://github.com/CSharperMantle/CmTetris/blob/main/README.md) and the corresponding wiki page.
+More details about this project can be found at the corresponding wiki page.
+
+#### Controls
+* `A` || `Left arrow`: Move left
+* `D` || `Right arrow`: Move right
+* `S` || `Down arrow`: Move down
+* `W` || `Up arrow`: Rotate
+* `Space`: Instant drop to the lowest
+* `Esc`: Pause
