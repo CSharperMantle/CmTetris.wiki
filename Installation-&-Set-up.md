@@ -25,7 +25,7 @@
 1. Go to [Tags](https://github.com/CSharperMantle/CmTetris/tags) page and download the source code zip file or check it out manually.
 2. Open the solution file with Visual Studio.
 3. Restore NuGet packages at **Tools** -> **NuGet Package Manager** -> **Manage NuGet Packages for Solution...** and click **Restore** on the top right of the package viewer when a yellow bar pops up. This will install all dependencies [as described in README.md](https://github.com/CSharperMantle/CmTetris#dependencies).
-4. Go to **Build** -> **Batch Build...** and select your desired projects to **Build**. Remember that a tag only guarantees the availability of the tagged project, that is to say, for example, [`tetriminify-1.1.0.0`](https://github.com/CSharperMantle/CmTetris/releases/tag/tetriminify-1.1.0.0) only promises that `Tetriminify 1.1.0.0` is available to use but not `Periotris` and `SimpleTetris` regardless of their version numbers.
+4. Go to **Build** -> **Batch Build...** and select your desired projects to **Build**. Remember that a tag only guarantees the availability of the tagged project, that is to say, for example, [`release/periotris-1.7.2.0`](https://github.com/CSharperMantle/CmTetris/releases/tag/release%2Fperiotris-1.7.2.0) only promises that `Periotris 1.7.2.0` is available to use but not `Tetriminify` and `SimpleTetris` regardless of their version numbers.
 5. Check the subfolders for each project in the solution folder for built files.
 
 ## Notes
