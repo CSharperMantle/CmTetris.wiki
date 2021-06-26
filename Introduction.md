@@ -33,6 +33,8 @@ More details about this project can be found at the corresponding wiki page.
 
 ### 3. `Periotris`
 
+**Important:** Periotris has been moved to [Periotris.Net](https://github.com/CSharperMantle/Periotris.Net) where future development will be made.
+
 ![Screenshot of Periotris](https://user-images.githubusercontent.com/32665105/108997960-37bd4b80-76db-11eb-8554-237beb8d5d3e.png)
 
 *Figure: In-game screenshot of Periotris 1.5.2.1 with 'Colors' and 'Assistance grid' options enabled*
